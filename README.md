@@ -8,7 +8,8 @@
 <img width="396" height="677" alt="image" src="https://github.com/user-attachments/assets/97b4805e-4a60-4125-8f58-1718c82df06b" />
 <img width="384" height="683" alt="image" src="https://github.com/user-attachments/assets/ed07b2be-0165-4dc8-b46d-ea3ac366eb56" />
 <img width="375" height="677" alt="image" src="https://github.com/user-attachments/assets/4687d2ce-eeaa-49ec-9418-47c820978e53" />
-
+## prmpt 
+Actúa como un desarrollador experto en Flutter. Crea un código completo para una app de catálogo llamada 'Nuestras Fragancias'. Necesito un GridView.builder con exactamente 2 columnas y 7 filas (14 elementos en total). Cada celda debe ser un Card que contenga: 1) Una imagen proveniente de una URL de GitHub en la parte superior. 2) Debajo de la imagen, tres filas de información: un título con el nombre del perfume, un subtítulo con la familia olfativa y una fila de 5 estrellas de calificación (algunas llenas y otras vacías). Usa un modelo de datos (clase) e invéntate 14 nombres de perfumes de lujo
 A new Flutter project.
 
 ## Getting Started
